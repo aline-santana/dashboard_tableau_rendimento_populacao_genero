@@ -13,4 +13,6 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - Gráficos de **barras** com cores distinguindo os gêneros. 
 - Gráfico de **barras** referente ao tamanho da população representado em **percentual**.
 - Gráficos de rendimento desenvolvidos em **valores (R$) e percentual** para melhor entendimento da distribuição e renda por gênero.
+- Distribuição de renda e da população disposta ao longo dos anos.
+
 
