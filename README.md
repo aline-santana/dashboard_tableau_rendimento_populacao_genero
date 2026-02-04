@@ -21,5 +21,12 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - Percentual aplicado no projeto para análise comparativa. 
 - Comparação gráfica de valores de distribuição e renda e distribuição populacional por gênero.
 
+## 🤖 Tecnologia utilizada
 
+- Microsoft Excel
+- Tabelas dinâmicas
+- Formatação condicional
+- Tableau
+- Controles visuais (barras e cartão)
+- Layout corporativo
 
