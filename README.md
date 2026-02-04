@@ -42,5 +42,20 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 
 2	– Arquivo ‘Censo 2010 sexo e região.csv’:
 - 2.1	– Neste arquivo selecionamos apenas o total de Homens e Mulheres consolidados e excluímos as demais informações.
+- 2.2	– Foram criadas colunas com esses totais, mas convertidos em porcentagem.
 
+3	– Arquivo ‘Censo 2022 População por sexo.csv’:
+- 3.1	– A coluna ‘Recorte Geográfico’ foi excluída permanecendo apenas as colunas ‘Sexo e População (pessoas)’.
+- 3.2	 - Foram criadas colunas com os valores da planilha em porcentagem. 
 
+## 📈 Dashboard
+
+- Foram desenvolvidos gráficos de barras referente a valores de rendimento por gênero em reais e porcentagem.
+- Um card foi aplicado para visualização do total da população em números.
+- Um gráfico foi desenvolvido para apresentar o total da população em porcentagem.
+
+## 🟰 Resultado esperado
+
+- Visualização da distribuição e renda por gênero através dos últimos dez anos.
+- Visualização da distribuição da população por gênero dos anos de 2010 e 2022.
+- Comparar a distribuição de renda da população por gênero, a fim de verificar o nível de desigualdade desta distribuição na sociedade brasileira. 
