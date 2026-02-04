@@ -8,16 +8,16 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 
 ## ⚙️Funcionalidades
 
-- Indicadores divididos por gênero em todos os gráficos e na tabela, para melhor comparação distribuição renda x população. 
+- Indicadores divididos por gênero em todos os gráficos e na tabela, para melhor comparação **distribuição renda x população**. 
 - Visão consolidada em **números** do tamanho da população.
 - Gráficos de **barras** com cores distinguindo os gêneros. 
 - Gráfico de **barras** referente ao tamanho da população representado em **percentual**.
-- Gráficos de rendimento desenvolvidos em **valores (R$) e percentual** para melhor entendimento da distribuição e renda por gênero.
+- Gráficos de rendimento desenvolvidos em **valores (R$) e percentual** para melhor entendimento da distribuição de renda por gênero.
 - Distribuição de renda e da população disposta ao longo dos anos.
 
 ## 🏷️ Indicadores
 
-- Total dos indicadores rendimento e população dados anualmente.
+- Total dos indicadores **rendimento e população** apresentados anualmente.
 - Percentual aplicado no projeto para análise comparativa. 
 - Comparação gráfica de valores de distribuição e renda e distribuição populacional por gênero.
 
