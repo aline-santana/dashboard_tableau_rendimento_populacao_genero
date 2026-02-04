@@ -15,4 +15,11 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - Gráficos de rendimento desenvolvidos em **valores (R$) e percentual** para melhor entendimento da distribuição e renda por gênero.
 - Distribuição de renda e da população disposta ao longo dos anos.
 
+## 🏷️ Indicadores
+
+- Total dos indicadores rendimento e população dados anualmente.
+- Percentual aplicado no projeto para análise comparativa. 
+- Comparação gráfica de valores de distribuição e renda e distribuição populacional por gênero.
+
+
 
