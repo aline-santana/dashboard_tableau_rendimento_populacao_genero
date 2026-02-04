@@ -33,14 +33,14 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 ## 🧼 Limpeza dos dados
 
 1 – Arquivo “Gênero e Tipo de Declaração (dados originais).csv”:
-1.1	- Apenas as colunas ‘Ano Calendário, Gênero, Tipo de Declaração, Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’ permaneceram na planilha. As demais colunas foram excluídas. 
-1.2	– As linhas que compreendem os anos de 2007 a 2009 foram excluídas da planilha.
-1.3	- Na coluna 'Gênero' foi alterado "Feminino pra Mulher" e "Masculino para Homem".
-1.4	– Foi criada uma coluna chamada ‘Total’ que soma valores das colunas ‘Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’.
-1.5	– Criou-se uma tabela dinâmica chamada ‘Rendimento’ com as colunas ‘Ano, Homem, Mulher e Total Geral’.
-1.6	– Na tabela dinâmica foram acrescidas colunas coma descrição ‘FEM (%), MAS (%), TOTAL (%)’ para entendermos em porcentagem a diferença da renda entre homens e mulheres.
+- 1.1	- Apenas as colunas ‘Ano Calendário, Gênero, Tipo de Declaração, Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’ permaneceram na planilha. As demais colunas foram excluídas. 
+- 1.2	– As linhas que compreendem os anos de 2007 a 2009 foram excluídas da planilha.
+- 1.3	- Na coluna 'Gênero' foi alterado "Feminino pra Mulher" e "Masculino para Homem".
+- 1.4	– Foi criada uma coluna chamada ‘Total’ que soma valores das colunas ‘Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’.
+- 1.5	– Criou-se uma tabela dinâmica chamada ‘Rendimento’ com as colunas ‘Ano, Homem, Mulher e Total Geral’.
+- 1.6	– Na tabela dinâmica foram acrescidas colunas coma descrição ‘FEM (%), MAS (%), TOTAL (%)’ para entendermos em porcentagem a diferença da renda entre homens e mulheres.
 
 2	– Arquivo ‘Censo 2010 sexo e região.csv’:
-2.1	– Neste arquivo selecionamos apenas o total de Homens e Mulheres consolidados e excluímos as demais informações.
+- 2.1	– Neste arquivo selecionamos apenas o total de Homens e Mulheres consolidados e excluímos as demais informações.
 
 
