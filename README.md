@@ -32,7 +32,7 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 
 ## 🧼 Limpeza dos dados
 
-1 – Arquivo “Gênero e Tipo de Declaração (dados originais).csv”:
+1 – Arquivo *“Gênero e Tipo de Declaração (dados originais).csv”*:
 - 1.1	- Apenas as colunas **’Ano Calendário, Gênero, Tipo de Declaração, Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’** permaneceram na planilha. As demais colunas foram excluídas.
 - 1.2	– As linhas que compreendem os anos de 2007 a 2009 foram excluídas da planilha.
 - 1.3	- Na coluna **'Gênero'** foram alterados os seguintes textos: **"Feminino substituído pra Mulher" e "Masculino substituído para Homem"**.
@@ -40,13 +40,13 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - 1.5	– Criou-se uma tabela dinâmica chamada **‘Rendimento’** com as seguintes colunas: **‘Ano, Homem, Mulher e Total Geral’**.
 - 1.6	– Na tabela dinâmica foram acrescidas colunas com a descrição **‘FEM (%), MAS (%), TOTAL (%)’** que converteu os valores apresentados nas colunas **’Homem, Mulher e Total Geral’** em porcentagem.
 
-2	– Arquivo ‘Censo 2010 sexo e região.csv’:
-- 2.1	– Neste arquivo selecionamos apenas o total de Homens e Mulheres consolidados e excluímos as demais informações.
-- 2.2	– Foram criadas colunas com esses totais, mas convertidos em porcentagem.
+2	– Arquivo *”Censo 2010 sexo e região.csv”*:
+- 2.1	– Neste arquivo selecionamos apenas o valor total consolidado separado por gênero **’Homem e Mulher’**. As demais informações foram excluídas.
+- 2.2	– Criação de novas colunas com esses totais, convertidos em porcentagem.
 
-3	– Arquivo ‘Censo 2022 População por sexo.csv’:
-- 3.1	– A coluna ‘Recorte Geográfico’ foi excluída permanecendo apenas as colunas ‘Sexo e População (pessoas)’.
-- 3.2	 - Foram criadas colunas com os valores da planilha em porcentagem. 
+3	– Arquivo *”Censo 2022 População por sexo.csv”*:
+- 3.1	– A coluna **‘Recorte Geográfico’** foi excluída permanecendo apenas as colunas **‘Sexo e População (pessoas)’**.
+- 3.2	 - Criação de novas colunas com os valores da planilha atualizada em porcentagem. 
 
 ## 📈 Dashboard
 
