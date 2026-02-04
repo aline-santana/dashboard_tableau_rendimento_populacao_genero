@@ -41,8 +41,9 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - 1.6	– Na tabela dinâmica foram acrescidas colunas com a descrição **‘FEM (%), MAS (%), TOTAL (%)’** que converteu os valores apresentados nas colunas **’Homem, Mulher e Total Geral’** em porcentagem.
 
 2	– Arquivo *”Censo 2010 sexo e região.csv”*:
-- 2.1	– Neste arquivo selecionamos apenas o valor total consolidado separado por gênero **’Homem e Mulher’**. As demais informações foram excluídas.
-- 2.2	– Criação de novas colunas com esses totais, convertidos em porcentagem.
+- 2.1	– Neste arquivo selecionamos apenas o valor total consolidado separado por gênero **’Homem e Mulher’**.
+- 2.2 - As demais informações foram excluídas.
+- 2.3	– Criação de novas colunas com os valores da planilha atualizada em porcentagem. 
 
 3	– Arquivo *”Censo 2022 População por sexo.csv”*:
 - 3.1	– A coluna **‘Recorte Geográfico’** foi excluída, permanecendo apenas as colunas **‘Sexo e População (pessoas)’**.
