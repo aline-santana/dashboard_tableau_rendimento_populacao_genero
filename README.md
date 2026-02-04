@@ -27,7 +27,7 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - Tabelas dinâmicas
 - Formatação condicional
 - Tableau
-- Controles visuais (barras e cartão)
+- Controles visuais (barras e tabela)
 - Layout corporativo
 
 ## 🧼 Limpeza dos dados
