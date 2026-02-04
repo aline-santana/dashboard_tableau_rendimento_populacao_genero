@@ -12,14 +12,14 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - Visão consolidada em **números** do tamanho da população.
 - Gráficos de **barras** com cores distinguindo os gêneros. 
 - Gráfico de **barras** referente ao tamanho da população representado em **percentual**.
-- Gráficos de rendimento desenvolvidos em **valores (R$) e percentual** para melhor entendimento da distribuição de renda por gênero.
+- Gráficos de rendimento desenvolvidos em **valores (R$) e percentual(%)** para melhor entendimento da distribuição de renda por gênero.
 - Distribuição de renda e da população disposta ao longo dos anos.
 
 ## 🏷️ Indicadores
 
 - Total dos indicadores **rendimento e população** apresentados anualmente.
 - Percentual aplicado no projeto para análise comparativa. 
-- Comparação gráfica de valores de '**distribuição de renda e distribuição populacional**' por gênero.
+- Comparação gráfica de valores de **distribuição de renda e distribuição populacional** por gênero.
 
 ## 🤖 Tecnologia utilizada
 
@@ -33,10 +33,10 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 ## 🧼 Limpeza dos dados
 
 1 – Arquivo “Gênero e Tipo de Declaração (dados originais).csv”:
-- 1.1	- Apenas as colunas ‘Ano Calendário, Gênero, Tipo de Declaração, Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’ permaneceram na planilha. As demais colunas foram excluídas. 
+- 1.1	- Apenas as colunas **’Ano Calendário, Gênero, Tipo de Declaração, Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’** permaneceram na planilha. As demais colunas foram excluídas.
 - 1.2	– As linhas que compreendem os anos de 2007 a 2009 foram excluídas da planilha.
-- 1.3	- Na coluna 'Gênero' foi alterado "Feminino pra Mulher" e "Masculino para Homem".
-- 1.4	– Foi criada uma coluna chamada ‘Total’ que soma valores das colunas ‘Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’.
+- 1.3	- Na coluna **'Gênero'** foram alterados os seguintes textos: **"Feminino substituído pra Mulher" e "Masculino substituído para Homem"**.
+- 1.4	– Uma coluna foi criada nomeada de **‘Total’**, que soma valores das colunas **‘Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’**.
 - 1.5	– Criou-se uma tabela dinâmica chamada ‘Rendimento’ com as colunas ‘Ano, Homem, Mulher e Total Geral’.
 - 1.6	– Na tabela dinâmica foram acrescidas colunas coma descrição ‘FEM (%), MAS (%), TOTAL (%)’ para entendermos em porcentagem a diferença da renda entre homens e mulheres.
 
