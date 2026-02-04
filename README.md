@@ -1,8 +1,8 @@
-# 📊 Análise Comparativa Rendimento x População X Gênero no Brasil entre 2010 e 2020 – Tableau
+# 📊 Análise Comparativa Rendimento x População x Gênero no Brasil de 2010 a 2020 – Tableau
 
-Esse projeto apresenta um dashboard interativo desenvolvido no **Tableau** para análise comparativa entre os rendimentos tributados apresentados através da declaração de imposto de renda dos anos 2010 a 2020 por gênero e tamanho da população brasileira também dividida por gênero anos 2010 e 2020. 
+Esse projeto apresenta um dashboard interativo desenvolvido no **Tableau**, para análise comparativa dos rendimentos tributados, apresentados na declaração de imposto de renda dos anos de 2010 a 2020, filtrados por gênero. Acrescido neste projeto temos o tamanho da população brasileira também dividida por gênero, que compreende os anos de 2010 e 2020. 
 Os dados foram obtidos nos sites da Receita Federal e do IBGE respectivamente. 
-O objetivo desse projeto é dar luz a distribuição da renda brasileira e tamanho da população dividida por gênero, verificando assim a distribuição da renda através do gênero e tamanho da população.
+O objetivo desse projeto é dar luz a distribuição da renda brasileira e tamanho da população dividida por gênero, verificando assim se esta distribuição é realizada de forma equitativa.
 
 <img width="1365" height="699" alt="Rendimento x População x Genero 2010 a 2020" src="https://github.com/user-attachments/assets/712e8f82-4311-4c27-83a0-bbfd78f901dc" />
 
