@@ -37,8 +37,8 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - 1.2	– As linhas que compreendem os anos de 2007 a 2009 foram excluídas da planilha.
 - 1.3	- Na coluna **'Gênero'** foram alterados os seguintes textos: **"Feminino substituído pra Mulher" e "Masculino substituído para Homem"**.
 - 1.4	– Uma coluna foi criada nomeada de **‘Total’**, que soma valores das colunas **‘Rendimentos Tributáveis e Rendimentos Tributação Exclusiva’**.
-- 1.5	– Criou-se uma tabela dinâmica chamada ‘Rendimento’ com as colunas ‘Ano, Homem, Mulher e Total Geral’.
-- 1.6	– Na tabela dinâmica foram acrescidas colunas coma descrição ‘FEM (%), MAS (%), TOTAL (%)’ para entendermos em porcentagem a diferença da renda entre homens e mulheres.
+- 1.5	– Criou-se uma tabela dinâmica chamada **‘Rendimento’** com as seguintes colunas: **‘Ano, Homem, Mulher e Total Geral’**.
+- 1.6	– Na tabela dinâmica foram acrescidas colunas com a descrição **‘FEM (%), MAS (%), TOTAL (%)’** que converteu os valores apresentados nas colunas **’Homem, Mulher e Total Geral’** em porcentagem.
 
 2	– Arquivo ‘Censo 2010 sexo e região.csv’:
 - 2.1	– Neste arquivo selecionamos apenas o total de Homens e Mulheres consolidados e excluímos as demais informações.
