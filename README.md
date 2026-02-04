@@ -12,7 +12,7 @@ O objetivo desse projeto é dar luz a distribuição da renda brasileira e taman
 - Visão consolidada em **números** do tamanho da população.
 - Gráficos de **barras** com cores distinguindo os gêneros. 
 - Gráfico de **barras** referente ao tamanho da população representado em **percentual**.
-- Gráficos de **barras** referente ao rendimento da população desenvolvidos em **valores (R$) e percentual (%)** para melhor entendimento a distribuição de renda por gênero.
+- Gráficos de **barras** referente ao rendimento da população desenvolvidos em **valores (R$) e percentual (%)** para melhor entendimento da distribuição de renda por gênero.
 - Distribuição de renda e da população disposta ao longo dos anos.
 
 ## 🏷️ Indicadores
